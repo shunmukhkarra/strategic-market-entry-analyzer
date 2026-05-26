@@ -9,20 +9,6 @@ An Excel-based decision support tool for evaluating market entry opportunities u
 - ROI Analysis
 - Dynamic Input-Driven Calculations
 
-## Workflow
-
-Inputs
-↓
-Market Sizing
-↓
-Competitor Analysis
-↓
-Market Attractiveness Assessment
-↓
-ROI Analysis
-↓
-Final Recommendation Dashboard
-
 ## Future Enhancements
 
 - Strategic Recommendation Dashboard
