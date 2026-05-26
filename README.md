@@ -9,6 +9,12 @@ An Excel-based decision support tool for evaluating market entry opportunities u
 - ROI Analysis
 - Dynamic Input-Driven Calculations
 
+## Demo Case Study
+
+A sample analysis has been included using a hypothetical electric vehicle startup (EcoRide) operating in the Indian market.
+
+This demonstrates the functionality of the tool and showcases how market sizing, competitor analysis, ROI evaluation, and strategic recommendations are generated.
+
 ## Future Enhancements
 
 - Strategic Recommendation Dashboard
