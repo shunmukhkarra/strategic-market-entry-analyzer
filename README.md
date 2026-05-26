@@ -1,8 +1,8 @@
 # Strategic Market Entry Analyzer
-# Project Overview
+## Project Overview
 An Excel-based decision support tool for evaluating market entry opportunities using market sizing, competitor analysis, attractiveness scoring, and ROI assessment.
 
-# Features
+## Features
 - TAM-SAM-SOM Market Sizing
 - Competitor Analysis
 - Market Attractiveness Scoring
